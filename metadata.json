@@ -1,0 +1,9 @@
+
+{
+  "name": "ERIS",
+  "description": "Event Reconnaissance and Intelligence System. Detect early. Understand faster. A high-performance Threat Intelligence Platform for security engineers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
